@@ -1,0 +1,14 @@
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\bin\Debug\net8.0\tp 1 c#.exe
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\bin\Debug\net8.0\tp 1 c#.deps.json
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\bin\Debug\net8.0\tp 1 c#.runtimeconfig.json
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\bin\Debug\net8.0\tp 1 c#.dll
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\bin\Debug\net8.0\tp 1 c#.pdb
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\tp 1 c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\tp 1 c#.AssemblyInfoInputs.cache
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\tp 1 c#.AssemblyInfo.cs
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\tp 1 c#.csproj.CoreCompileInputs.cache
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\tp 1 c#.dll
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\refint\tp 1 c#.dll
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\tp 1 c#.pdb
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\tp 1 c#.genruntimeconfig.cache
+C:\Users\massinlkhatir\source\repos\tp 1 c#\tp 1 c#\obj\Debug\net8.0\ref\tp 1 c#.dll
